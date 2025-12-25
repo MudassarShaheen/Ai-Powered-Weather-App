@@ -1,0 +1,7 @@
+{
+  "name": "GeoPulse Explorer",
+  "description": "A sophisticated geolocation application that captures your coordinates and uses Gemini AI to provide context and insights about your current location.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
